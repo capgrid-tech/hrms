@@ -22,7 +22,7 @@
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2023-03-16 13:26:36.587258",
+ "modified": "2026-10-26 19:29:11.951886",
  "modified_by": "Administrator",
  "module": "HR",
  "name": "Employee Feedback Criteria",
@@ -69,5 +69,6 @@
  "quick_entry": 1,
  "sort_field": "modified",
  "sort_order": "DESC",
- "states": []
+ "states": [],
+ "track_changes": 1
 }

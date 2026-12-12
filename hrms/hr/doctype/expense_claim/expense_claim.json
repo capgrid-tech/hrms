@@ -380,7 +380,7 @@
  "idx": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-08-29 17:15:18.647094",
+ "modified": "2026-10-26 19:29:03.141871",
  "modified_by": "Administrator",
  "module": "HR",
  "name": "Expense Claim",
@@ -448,5 +448,6 @@
  "sort_order": "DESC",
  "states": [],
  "timeline_field": "employee",
- "title_field": "title"
+ "title_field": "title",
+ "track_changes": 1
 }

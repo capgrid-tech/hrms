@@ -123,7 +123,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2021-01-04 18:47:45.146652",
+ "modified": "2026-10-26 19:30:27.286816",
  "modified_by": "Administrator",
  "module": "HR",
  "name": "Leave Ledger Entry",
@@ -186,5 +186,7 @@
  ],
  "sort_field": "modified",
  "sort_order": "ASC",
- "title_field": "employee"
+ "states": [],
+ "title_field": "employee",
+ "track_changes": 1
 }

@@ -263,7 +263,7 @@
  "icon": "fa fa-flag",
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2023-03-01 16:57:46.413627",
+ "modified": "2026-10-26 19:29:08.869468",
  "modified_by": "Administrator",
  "module": "Payroll",
  "name": "Salary Component",
@@ -289,5 +289,6 @@
  ],
  "sort_field": "modified",
  "sort_order": "DESC",
- "states": []
+ "states": [],
+ "track_changes": 1
 }

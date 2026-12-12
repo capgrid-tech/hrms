@@ -185,7 +185,7 @@
  "icon": "fa fa-bookmark",
  "idx": 1,
  "links": [],
- "modified": "2023-01-09 13:34:47.274465",
+ "modified": "2026-10-26 19:29:46.943239",
  "modified_by": "Administrator",
  "module": "HR",
  "name": "Job Opening",
@@ -210,5 +210,6 @@
  ],
  "sort_field": "modified",
  "sort_order": "ASC",
- "states": []
+ "states": [],
+ "track_changes": 1
 }
